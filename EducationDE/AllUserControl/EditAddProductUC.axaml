@@ -1,0 +1,50 @@
+<UserControl  x:Class="EducationDE.AllUserControl.EditAddProductUC"
+            xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:uc="clr-namespace:EducationDE.AllUserControl"
+             xmlns:vm="using:EducationDE.AllUserControl"
+
+             mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+
+             x:DataType="vm:EditAddProductUC">
+ 
+ 
+    <Grid>
+     <StackPanel  HorizontalAlignment="Center" VerticalAlignment="Center" Orientation="Vertical">
+        <Image Width="100" Height="100" Name="PhotoImage" Source="{Binding }"></Image>
+        <TextBox Name="PathTextBox" Text="{Binding _product.Photopath}"></TextBox>
+          <Button  Name="PhotoButton" Click="PhotoButton_OnClick">Выбрать изображение</Button>
+        <StackPanel Orientation="Horizontal">
+            <StackPanel Orientation="Vertical">
+            <TextBlock>Артикул</TextBlock>
+              <TextBlock>Наименование</TextBlock>
+              <TextBlock>Ед.изм.</TextBlock>
+              <TextBlock>Цена</TextBlock>
+              <TextBlock>Поставщик</TextBlock>
+              <TextBlock>Производитель</TextBlock>
+              <TextBlock>Категория</TextBlock>
+              <TextBlock>Скидка</TextBlock>
+              <TextBlock>На складе</TextBlock>
+              <TextBlock>Описание</TextBlock>
+
+            </StackPanel>  
+             <StackPanel Name="MainPanel" Orientation="Vertical">
+                    <TextBox Name="ArticuleTextBox" Text="{Binding _product.Productarticul}"></TextBox>
+                    <TextBox Name="NameTextBox" Text="{Binding _product.Productname}"></TextBox>
+                    <TextBox Name="UnitTextBox" Text="{Binding _product.Productunit}"></TextBox>
+                    <TextBox Name="PriceTextBox" Text="{Binding StrPrice}"></TextBox>
+                    <ComboBox Name="ManufacturerComboBox" SelectedItem="{Binding _product.ManufacturerNavigation}" ItemsSource="{Binding manufacturers}" DisplayMemberBinding="{Binding Manufacturername}"></ComboBox>
+                    <ComboBox Name="SupplierComboBox" SelectedItem="{Binding _product.SupplierNavigation}" ItemsSource="{Binding suppliers}" DisplayMemberBinding="{Binding Suppliername}"></ComboBox>
+                    <ComboBox Name="CategoryComboBox" SelectedItem="{Binding _product.CategoryNavigation}" ItemsSource="{Binding categories}" DisplayMemberBinding="{Binding Categoryname}"></ComboBox>
+                    <TextBox Name="DiscountTextBox" Text="{Binding StrDiscount}"></TextBox>
+                    <TextBox Name="StockTextBox" Text="{Binding StrCount}"></TextBox>
+                    <TextBox Name="DescriptionTextBox" Text="{Binding _product.Description}"></TextBox>
+                </StackPanel>
+        </StackPanel>
+        <Button Name="OkButton" Click="OkButton_OnClick">Сохранить</Button>
+    </StackPanel>
+
+  </Grid>
+</UserControl>

@@ -1,0 +1,31 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+        x:Class="EducationDE.MainWindow"
+        Title="EducationDE">
+   <Grid>
+       <Grid.RowDefinitions>
+           <RowDefinition Height="*"></RowDefinition>
+           <RowDefinition Height="5*"></RowDefinition>
+       </Grid.RowDefinitions>
+
+
+    <Image Width="300" Height="300" HorizontalAlignment="Left" Name="IconImage"></Image>
+
+
+    <StackPanel HorizontalAlignment="Right">
+            <TextBlock HorizontalAlignment="Right" Name="MainTextBlock"></TextBlock>
+           <Button Name="BackButton" Click="BackButton_OnClick">Назад</Button>
+
+    </StackPanel>
+
+        <TextBlock HorizontalAlignment="Center" Name="TitleTextBlock"></TextBlock>
+
+
+    <ContentControl Grid.Row="1" Name="MainContentControl"></ContentControl>
+
+
+   </Grid>
+</Window>

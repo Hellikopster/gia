@@ -1,0 +1,37 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+             x:Class="AllUserControl.AuthUC">
+
+  <Grid>
+     <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Orientation="Vertical">
+        <StackPanel Orientation="Horizontal">
+            <StackPanel Orientation="Vertical">
+              <TextBlock>Войти</TextBlock>
+              <TextBlock>Пароль</TextBlock>
+            </StackPanel>  
+             <StackPanel Orientation="Vertical">
+                    <TextBox Name="LoginTextBox"></TextBox>
+                    <TextBox Name="PasswordTextBox"></TextBox>
+              </StackPanel>
+        </StackPanel>
+        <Button Name="LoginButton" 
+        Click="LoginButton_OnClick" 
+        Width="120" 
+        Height="35" 
+        Margin="5" 
+        Padding="10,5">Войти</Button>
+
+<Button Name="GuestButton" 
+        Click="GuestButton_OnClick" 
+        Width="120" 
+        Height="35" 
+        Margin="5" 
+        Padding="10,5">Гость</Button>
+
+    </StackPanel>
+
+  </Grid>
+</UserControl>

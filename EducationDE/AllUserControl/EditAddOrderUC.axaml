@@ -1,0 +1,35 @@
+<UserControl x:Class="EducationDE.AllUserControl.EditAddOrderUC"
+            xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+             xmlns:uc="clr-namespace:EducationDE.AllUserControl"
+             xmlns:vm="using:EducationDE.AllUserControl"
+
+             mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+
+             x:DataType="vm:EditAddOrderUC">
+ 
+<Grid>      
+      <StackPanel>
+ <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Orientation="Horizontal">
+                <StackPanel Orientation="Vertical">
+                    <TextBlock >Статус</TextBlock>
+                    <TextBlock >Адрес</TextBlock>
+                    <TextBlock >Дата заказа</TextBlock>
+                    <TextBlock >Дата выдачи</TextBlock>                   
+                </StackPanel>
+                <StackPanel Name="MainPanel" Orientation="Vertical">
+                    <ComboBox Name="StatusComboBox"  ItemsSource="{Binding statuses}" DisplayMemberBinding="{Binding Statusname}"></ComboBox>
+                    <ComboBox Name="AddressComboBox"  ItemsSource="{Binding addresses}" DisplayMemberBinding="{Binding Addressname}"></ComboBox>
+                  <DatePicker Name="DateStart" ></DatePicker>
+                 <DatePicker Name="DateIssue"></DatePicker>
+
+                </StackPanel>
+   </StackPanel>
+            <Button Name="OkButton" Click="OkButton_OnClick">Ок</Button>
+        </StackPanel>
+</Grid>
+
+
+</UserControl>
